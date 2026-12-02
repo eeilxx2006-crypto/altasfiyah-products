@@ -57,5 +57,13 @@
  "coffee": [
   "coffee_1.jpg",
   "coffee_2.jpg"
+ ],
+ "dresser": [
+  "dresser_1.jpg",
+  "dresser_2.jpg",
+  "dresser_3.jpg"
+ ],
+ "nightstand": [
+  "nightstand_1.jpg"
  ]
 }
